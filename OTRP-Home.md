@@ -1,3 +1,5 @@
+**！このページは準備中です。！**
+
 <img src="https://github.com/teamhimeh/simutrans/blob/OTRP/documentation/logo/OTRP_logo.png" width="600">  
 
 （ロゴ提供： [128な人](https://twitter.com/128na) ）  
