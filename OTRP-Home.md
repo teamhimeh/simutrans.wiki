@@ -31,6 +31,8 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 OTRP専用のmakeobjはありません．simutrans standardのmakeobjをご利用ください．
 
+[このバージョンの変更点はこちらを参照してください。](https://github.com/teamhimeh/simutrans/wiki/OTRP-Releases)
+
 # 導入方法
 1. ribi-arrowをDLしてお使いのpakセットに入れる
 2. pakフォルダの中にあるmenuconfでsimpletoolsの37番に適当なキーを割り当てる．例えばmenuconf.tabに`simple_tool[37]=,:`と追記すればコロンを押すとRibiArrowが出現する．
