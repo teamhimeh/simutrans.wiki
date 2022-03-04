@@ -28,6 +28,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 - mac(Intel): https://osdn.net/projects/otrp/downloads/76811/sim-mac-OTRPv31.zip/  
 - Linux: https://osdn.net/projects/otrp/downloads/76811/sim-linux-OTRPv31.zip/  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
+- [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
 OTRP専用のmakeobjはありません．simutrans standardのmakeobjをご利用ください．
 
