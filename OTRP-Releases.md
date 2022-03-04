@@ -6,6 +6,7 @@ OTRPのリリースログです。v30以前の更新内容は https://otrp-info.
 
 - Simutrans KU-TA v6をベースに切り替えました。
     - KU-TA版については[こちら](https://kanazawaxpress.blog.fc2.com/blog-entry-222.html)を参照してください。
+    - KU-TA版では取り除かれていたログ送信機能は、本バージョンでは動作します。
     - 以下の変更項目についてはKU-TA版を基準とした変更になります。
 - mac版で起動できない問題を修正しました。
 - 「回復運転」の状態をゲームにセーブするようにしました。
