@@ -4,7 +4,7 @@ OTRPのリリースログです。v30以前の更新内容は https://otrp-info.
 更新日： 2022年3月4日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/76811
 
-- Simutrans KU-TA　v6をベースに切り替えました。
+- Simutrans KU-TA v6をベースに切り替えました。
     - KU-TA版については[こちら](https://kanazawaxpress.blog.fc2.com/blog-entry-222.html)を参照してください。
     - 以下の変更項目についてはKU-TA版を基準とした変更になります。
 - mac版で起動できない問題を修正しました。
