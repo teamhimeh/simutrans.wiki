@@ -15,3 +15,5 @@ OTRPのリリースログです。v30以前の更新内容は https://otrp-info.
     - デフォルト値は50万です。
 - https://github.com/teamhimeh/simutrans/issues/46 で報告された問題を修正しました。
 - delay toleranceと「出発直前に積載」を組み合わせたときに積載できなくなる問題を修正しました。
+- ja.tabを更新しました。
+    - KU-TA版の `ja.KU-TA_transfer.tab` の内容を追記しただけです。
