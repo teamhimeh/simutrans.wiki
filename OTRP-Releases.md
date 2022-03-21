@@ -1,5 +1,20 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
 
+## v32
+更新日： 2022年3月21日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/77049
+
+- カーソルがマップ境界外にある場合でも、マウスホイール操作によって画面の拡大/縮小ができるようになりました。
+- 表示設定に`Put new toolbar below others`を追加しました。
+    - ONにすると、新しく開いたツールバーは他のツールバーの下に配置されます。（昔の挙動と同じです。）
+    - この項目を有効にする場合は、themeで`remember_window_positions=0`とすることを推奨します。（ツールバーが以前に開かれた位置が優先されるため。）
+- general_tool[46] (TOOL_REMOVE_SIGNAL) を追加しました。
+    - スクリプト生成ツール(general_tool[44])は、general_tool[47]に移動しました。（一部のmenubarに影響が出ます）
+    - 本家nightly r10488での変更と同等のものです。
+- マップ上で信号をクリックする際に表示されるダイアログに「remove signal」ボタンを追加しました。
+    - 本家nightly r10488での変更と同等のものです。
+- 信号設置ツールの設置間隔の上限を50から255に変更しました。
+
 ## v31
 更新日： 2022年3月4日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/76811
