@@ -1,5 +1,16 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
 
+## v32_1
+更新日： 2022年4月18日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/77153
+
+- 以下のスクリプト関数を追加しました。
+    - `world` class
+        - static integer **get_bits_per_month()** ... bits_per_monthを返します
+    - `factory_x` class
+        - integer **get_rotate()** ... 建物の回転（0,1,2,3）を返します
+        - integer **get_base_production()** ... BPM=18を基準とする産業の生産量を返します
+
 ## v32
 更新日： 2022年3月21日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/77049
