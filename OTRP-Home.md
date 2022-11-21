@@ -23,10 +23,10 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 # ダウンロード
 実行には本体の他にribi-arrowアドオンが必要なので https://osdn.net/projects/otrp/downloads/76098/RibiArrow.zip/ からDLしてpakセットの中に突っ込んでください．  
 
-本体は下のリンクからどうぞ．**（2022年4月18日　ver32_1に更新）**  
-- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/77153/sim-WinGDI64-OTRPv32_1.exe/  
-- mac(Intel): https://osdn.net/projects/otrp/downloads/77153/sim-mac-OTRPv32_1.zip/  
-- Linux: https://osdn.net/projects/otrp/downloads/77153/sim-linux-OTRPv32_1.zip/  
+本体は下のリンクからどうぞ．**（2022年11月21日　ver32_2に更新）**  
+- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78017/sim-WinGDI64-OTRPv32_2.exe/  
+- mac(Intel): https://osdn.net/projects/otrp/downloads/78017/sim-mac-OTRPv32_2.zip/  
+- Linux: https://osdn.net/projects/otrp/downloads/78017/sim-linux-OTRPv32_2.zip/  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
@@ -186,6 +186,7 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 - 車庫画面で「置換編成に登録」を押すと，車庫に到着した編成の組成をその編成と同じにします．
 - 路線ごとに駅間所要時間を表示できます．路線一覧ウィンドウから利用できます．時刻の単位は発車時間指定に使われているものです．
 - 駅一覧ウィンドウのオプションで，「公共駅を含める」を有効にすると，自社の乗り入れがある公共駅も駅一覧ウィンドウに表示されます．
+- 駅併合ツールは「設定」→「ライバル会社」画面にあります。ツールは公共事業プレイヤーで実行してください。
 
 # 設定項目
 主にsimuconf.tabや「高度な設定」で編集する項目です．  
