@@ -1,4 +1,11 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v33
+更新日： 2022年12月10日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78059
+
+- "設定" -> "表示設定"の機能をsimutrans standardから移植しました。
+  - （GUI Settingsタブ）Screen scale
+  - （map viewタブ）Infinite mouse scrolling ... [なるみ](https://twitter.com/mh_narumisimu)さんによるcontribution
 
 ## v32_2
 更新日： 2022年11月21日  
