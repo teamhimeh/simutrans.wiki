@@ -23,10 +23,10 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 # ダウンロード
 実行には本体の他にribi-arrowアドオンが必要なので https://osdn.net/projects/otrp/downloads/76098/RibiArrow.zip/ からDLしてpakセットの中に突っ込んでください．  
 
-本体は下のリンクからどうぞ．**（2022年12月10日　ver33に更新）**  
-- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78059/sim-WinGDI64-OTRPv33.exe/  
-- mac(Intel): https://osdn.net/projects/otrp/downloads/78059/sim-mac-OTRPv33.zip/  
-- Linux: https://osdn.net/projects/otrp/downloads/78059/sim-linux-OTRPv33.zip/  
+本体は下のリンクからどうぞ．**（2023年1月1日　ver33_1に更新）**  
+- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78127/sim-WinGDI64-OTRPv33_1.exe/  
+- mac(Intel): https://osdn.net/projects/otrp/downloads/78127/sim-mac-OTRPv33_1.zip/  
+- Linux: https://osdn.net/projects/otrp/downloads/78127/sim-linux-OTRPv33_1.zip/  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
@@ -209,7 +209,8 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 
 # データの互換性
 ## アドオンの互換性
-OTRPはsimutrans standard向けのアドオンであれば全て使えます．OTRP専用アドオンというのは存在しません．
+OTRPはsimutrans standard向けのアドオンであれば全て使えます．
+[斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)はOTRP専用です。
 ## セーブデータの互換性
 - simutrans standardのデータは120.3を含めそのまま読み込めます．
 - extended版OTRPとの互換性はありません．
