@@ -1,7 +1,15 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v33_2_1
+更新日： 2023年1月24日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78146
+
+[斜めタイル停留所](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に関するバグ修正を行いました。
+- クラッシュすることがある問題を修正
+- 振り分け信号において、編成長ちょうどのホームに停車できない問題を修正
+
 ## v33_2
 更新日： 2023年1月7日  
-ダウンロード先： https://osdn.net/projects/otrp/releases/78146
+ダウンロード先： <s>https://osdn.net/projects/otrp/releases/78146</s>
 
 [斜めタイル停留所](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に関するバグ修正を行いました。
 - 停留所から線路を分岐させられる問題を修正
