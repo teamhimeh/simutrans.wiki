@@ -25,7 +25,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 本体は下のリンクからどうぞ．**（2023年2月8日　ver33_2_3に更新）**  
 - windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78244/sim-WinGDI64-OTRPv33_2_3.zip/  
-- mac(Intel): https://osdn.net/projects/otrp/downloads/78244/sim-mac-OTRPv33_2_3.zip/  
+- mac(Universal): https://osdn.net/projects/otrp/downloads/78244/sim-mac-OTRPv33_2_3.zip/  
 - Linux: https://osdn.net/projects/otrp/downloads/78244/sim-linux-OTRPv33_2_3.zip/  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
