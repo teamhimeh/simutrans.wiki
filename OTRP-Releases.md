@@ -1,4 +1,11 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v33_2_3
+更新日： 2023年2月8日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78244
+
+- Fatal error発生時にエラーメッセージが表示されない問題を修正。
+- 線路とホームの形状によってクラッシュする問題を修正。
+
 ## v33_2_2
 更新日： 2023年2月2日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78235
