@@ -1,4 +1,11 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v33_2_4
+更新日： 2023年3月20日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78415
+
+- NetSimutransの接続画面を閉じるとクラッシュすることがある問題を修正
+- 斜めタイル駅に停車した時に、車両位置が正しく計算されないことがある問題を修正
+
 ## v33_2_3
 更新日： 2023年2月8日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78244
