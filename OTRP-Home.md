@@ -23,10 +23,10 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 # ダウンロード
 実行には本体の他にribi-arrowアドオンが必要なので https://osdn.net/projects/otrp/downloads/76098/RibiArrow.zip/ からDLしてpakセットの中に突っ込んでください．  
 
-本体は下のリンクからどうぞ．**（2023年2月8日　ver33_2_3に更新）**  
-- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78244/sim-WinGDI64-OTRPv33_2_3.zip/  
-- mac(Universal): https://osdn.net/projects/otrp/downloads/78244/sim-mac-OTRPv33_2_3.zip/  
-- Linux: https://osdn.net/projects/otrp/downloads/78244/sim-linux-OTRPv33_2_3.zip/  
+本体は下のリンクからどうぞ．**（2023年3月20日　ver33_2_4に更新）**  
+- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78415/sim-WinGDI64-OTRPv33_2_4.zip/  
+- mac(Universal): https://osdn.net/projects/otrp/downloads/78415/sim-mac-OTRPv33_2_4.zip/  
+- Linux: https://osdn.net/projects/otrp/downloads/78415/sim-linux-OTRPv33_2_4.zip/  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
