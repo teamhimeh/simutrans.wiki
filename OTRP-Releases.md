@@ -1,4 +1,11 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v33_2_5
+更新日： 2023年3月31日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78465
+
+- 架線の張り替え時に、路面軌道の最高速度が道路の最高速度になる問題を修正
+- 車両の譲渡機能において、Route costの再計算が行われなかった問題を修正
+
 ## v33_2_4
 更新日： 2023年3月20日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78415
