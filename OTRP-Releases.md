@@ -5,6 +5,7 @@ OTRPのリリースログです。v30以前の更新内容は https://otrp-info.
 
 - スケジュールにおいて、路線間での発車枠共有機能を追加しました。
   - [ja.tab](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)も併せて更新されています。
+  - 使い方は[こちら](https://github.com/teamhimeh/simutrans/wiki/OTRP-Home#%E8%B7%AF%E7%B7%9A%E9%96%93%E3%81%A7%E3%81%AE%E7%99%BA%E8%BB%8A%E6%9E%A0%E3%81%AE%E5%85%B1%E6%9C%89)を参照してください。
 
 ## v33_2_5
 更新日： 2023年3月31日  
