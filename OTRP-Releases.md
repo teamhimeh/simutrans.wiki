@@ -1,4 +1,11 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v34
+更新日： 2023年5月14日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78765
+
+- スケジュールにおいて、路線間での発車枠共有機能を追加しました。
+  - [ja.tab](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)も併せて更新されています。
+
 ## v33_2_5
 更新日： 2023年3月31日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78465
