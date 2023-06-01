@@ -1,4 +1,14 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v35
+更新日： 2023年6月1日  
+ダウンロード先： https://osdn.net/projects/otrp/releases/78834
+
+- 発車時刻が不正になることがある問題を修正
+- 回復運転機能の使用時に最高速度の更新が正しく行われない問題を修正
+- プラットフォームの有効長を表示。編成の有効長は小数点表示に変更。
+<image src="https://github.com/teamhimeh/simutrans/assets/23522523/526ed9a8-d309-4a88-a82b-f7934c0c011d" width=60% /> 
+
+
 ## v34
 更新日： 2023年5月14日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78765
