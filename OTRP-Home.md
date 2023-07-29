@@ -24,15 +24,22 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 実行には本体の他にribi-arrowアドオンが必要なので https://osdn.net/projects/otrp/downloads/76098/RibiArrow.zip/ からDLしてpakセットの中に突っ込んでください．  
 
 本体は下のリンクからどうぞ．**（2023年6月1日　ver35に更新）**  
-- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78834/sim-WinGDI64-OTRPv35.zip/  
-- mac(Universal): https://osdn.net/projects/otrp/downloads/78834/sim-mac-OTRPv35.zip/  
-- Linux: https://osdn.net/projects/otrp/downloads/78834/sim-linux-OTRPv35.zip/  
+- windows(GDI 64bit): https://ftp.iij.ad.jp/pub/osdn.jp/otrp/78834/sim-WinGDI64-OTRPv35.zip  
+- mac(Universal): https://ftp.iij.ad.jp/pub/osdn.jp/otrp/78834/sim-mac-OTRPv35.zip  
+- Linux: https://ftp.iij.ad.jp/pub/osdn.jp/otrp/78834/sim-linux-OTRPv35.zip  
 - ソース: https://github.com/teamhimeh/simutrans/tree/OTRP-KUTAv6  
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
 OTRP専用のmakeobjはありません．simutrans standardのmakeobjをご利用ください．
 
 [このバージョンの変更点はこちらを参照してください。](https://github.com/teamhimeh/simutrans/wiki/OTRP-Releases)
+
+<details>
+<summary>OSDN本家のダウンロードリンク</summary>
+- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78834/sim-WinGDI64-OTRPv35.zip/  
+- mac(Universal): https://osdn.net/projects/otrp/downloads/78834/sim-mac-OTRPv35.zip/  
+- Linux: https://osdn.net/projects/otrp/downloads/78834/sim-linux-OTRPv35.zip/  
+</details>
 
 # 導入方法
 1. ribi-arrowをDLしてお使いのpakセットに入れる
