@@ -35,10 +35,11 @@ OTRP専用のmakeobjはありません．simutrans standardのmakeobjをご利�
 [このバージョンの変更点はこちらを参照してください。](https://github.com/teamhimeh/simutrans/wiki/OTRP-Releases)
 
 <details>
-<summary>OSDN本家のダウンロードリンク</summary>
-- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78834/sim-WinGDI64-OTRPv35.zip/  
-- mac(Universal): https://osdn.net/projects/otrp/downloads/78834/sim-mac-OTRPv35.zip/  
-- Linux: https://osdn.net/projects/otrp/downloads/78834/sim-linux-OTRPv35.zip/  
+<summary>（備考）OSDN本家のダウンロードリンク</summary>
+<p>OSDNは、2023年7月ごろより機能を停止しています。このため、現在はミラーサイトをダウンロードリンクとして案内しています。</p>
+<p>- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78834/sim-WinGDI64-OTRPv35.zip/  </p>
+<p>- mac(Universal): https://osdn.net/projects/otrp/downloads/78834/sim-mac-OTRPv35.zip/  </p>
+<p>- Linux: https://osdn.net/projects/otrp/downloads/78834/sim-linux-OTRPv35.zip/  </p>
 </details>
 
 # 導入方法
