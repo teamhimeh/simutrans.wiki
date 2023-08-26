@@ -1,4 +1,7 @@
 OTRPのリリースログです。v30以前の更新内容は https://otrp-info.128-bit.net/ を参照してください。
+## v35_1
+https://github.com/teamhimeh/simutrans/releases/tag/v35_1 を参照してください。
+
 ## v35
 更新日： 2023年6月1日  
 ダウンロード先： https://osdn.net/projects/otrp/releases/78834
