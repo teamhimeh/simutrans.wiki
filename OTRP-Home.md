@@ -28,14 +28,14 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 OTRP専用のmakeobjはありません．simutrans standardのmakeobjをご利用ください．
 
-[このバージョンの変更点はこちらを参照してください。](https://github.com/teamhimeh/simutrans/wiki/OTRP-Releases)
+
 
 <details>
-<summary>（備考）OSDN本家のダウンロードリンク</summary>
+<summary>v35以前のバイナリについて</summary>
 <p>OSDNは、2023年7月ごろより機能を停止しています。このため、現在はミラーサイトをダウンロードリンクとして案内しています。</p>
-<p>- windows(GDI 64bit): https://osdn.net/projects/otrp/downloads/78834/sim-WinGDI64-OTRPv35.zip/  </p>
-<p>- mac(Universal): https://osdn.net/projects/otrp/downloads/78834/sim-mac-OTRPv35.zip/  </p>
-<p>- Linux: https://osdn.net/projects/otrp/downloads/78834/sim-linux-OTRPv35.zip/  </p>
+<p><a href="https://ftp.iij.ad.jp/pub/osdn.jp/otrp/">ミラーサイト（IIJ）</a></p>
+<p><a href="https://osdn.net/projects/otrp/">もともとのOSDNのプロジェクトページ</a></p>
+<p><a href="https://github.com/teamhimeh/simutrans/wiki/OTRP-Releases">v35以前のリリースノート</a></p>
 </details>
 
 # 導入方法
