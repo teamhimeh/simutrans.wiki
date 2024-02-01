@@ -23,7 +23,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 # ダウンロード
 実行には本体の他にribi-arrowアドオンが必要なので [こちらからダウンロード](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip) してpakセットの中に突っ込んでください．  
 
-- [**v35_1のダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) （2023年8月26日 更新）
+- [**ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
 <details>
