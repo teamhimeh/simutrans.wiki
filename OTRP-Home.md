@@ -26,6 +26,8 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 - [**ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
+v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
+
 <details>
 <summary>v35以前のバイナリについて</summary>
 <p>OSDNは、2023年7月ごろより機能を停止しています。このため、現在はミラーサイトをダウンロードリンクとして案内しています。</p>
