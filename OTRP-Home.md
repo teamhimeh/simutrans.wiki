@@ -253,7 +253,8 @@ OTRPはSimutrans Standardからの派生物ですので，Standardのライセ�
 
 # おねがい
 バグ探しには皆さんのお力が必要です．バグと思われる挙動があればtwitter [@OTRPatch](https://twitter.com/OTRPatch) に報告していただけるとありがたいです．  
-特に「ネットワークプレイ」が安定動作するかが確認取れてないので遊んでみて動作状況を教えていただけるとうれしいです．ぜひOTRPでNSを楽しんでみてください．
+特に「ネットワークプレイ」が安定動作するかが確認取れてないので遊んでみて動作状況を教えていただけるとうれしいです．ぜひOTRPでNSを楽しんでみてください．  
+現在確認されているバグは[こちらから](https://github.com/teamhimeh/simutrans/projects/2)ご確認いただけます。
 
 [1]:https://twitter.com/shingoushori
 [2]:https://twitter.com/hypersimu
