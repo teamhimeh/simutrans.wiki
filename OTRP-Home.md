@@ -21,10 +21,10 @@ English document is not available. Please use a translation service.
 Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?src=hash)
 
 # ダウンロード
-実行には本体の他にribi-arrowアドオンが必要なので [こちらからダウンロード](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip) してpakセットの中に突っ込んでください．  
-
 - [**ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
+
+実行には本体の他にribi-arrowアドオンが必要です.  [こちらからダウンロード](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip) してpakセットの中に突っ込んでください．
 
 v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
 
@@ -39,9 +39,15 @@ v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/re
 # 導入方法
 1. ribi-arrowをDLしてお使いのpakセットに入れる
 2. pakフォルダの中にあるmenuconfでsimpletoolsの37番に適当なキーを割り当てる．例えばmenuconf.tabに`simple_tool[37]=,:`と追記すればコロンを押すとRibiArrowが出現する．
-3. 本体をDLし，simutrans.exeが入ってる所と同じディレクトリに実行ファイルを入れる．
-4. DLした実行ファイルを起動する．
-standard版のsveファイルを上書きしないように気をつけましょう．
+3. 本体(122.0を推奨)をDLし，simutrans.exeが入ってる所と同じディレクトリに、OTRPの実行ファイルを入れる．
+4. OTRPの実行ファイルを起動する．
+
+以上で導入完了です。ゲームを保存する際は, standard版のsveファイルを上書きしないように気をつけましょう．
+
+## 本体のバージョンについて
+OTRPは、最新版ではなく、バージョン122.0の本体に導入する必要があります。
+[https://sourceforge.net/projects/simutrans/files/simutrans/122-0/](https://sourceforge.net/projects/simutrans/files/simutrans/122-0/) から、自分のOSに合うものを取得してください。
+また、Paksetは122.0に対応したものを導入してください。最新版のPaksetでは、正常に動作しないことがあります。
 
 ## mac・linuxユーザーの皆さまへ
 OTRPの動作にはzstdというライブラリのインストールが必要です．  
