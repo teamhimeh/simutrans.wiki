@@ -198,6 +198,7 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 1. ファイルは`simutrans/generated-scripts/`に出力されます．適当なdescription.tabを書いた上で，hm_toolkit_v1.nutと合わせてご利用ください．
 
 ## その他
+- 現在更新を停止しているKU-TA版(金沢大学・金沢工業大学鉄道愛好会による改造版Simutrans)に実装されていた各機能を取り込んでいます。具体的な内容は、[金沢大学・金沢工業大学鉄道愛好会さまによる解説ページ](https://kanazawaxpress.blog.fc2.com/blog-entry-222.html)を参照してください。
 - 運賃収受に伴う金額表示をON/OFFできるようになりました．表示設定ウィンドウから切り替えられるほか，simple_tool[38]にキーを割り当てることでも切り替えることができます．
 - 交差点でのスムーズな通行を実現するため，交差点タイルでは車両がタイルを予約しています．予約状況は鉄道の閉塞予約解除ツール（bキー）を使うことで確認できます．タイルをクリックすることで予約を手動で解除することもできます．
 - 駅/停留所の公共化ツールをshiftを押しながら使うと，現在有効なプレイヤー所属の停留所になります．ctrlキーを押しながら使うと，駅設備をもとのプレイヤー所有にしたまま公共化（公共駅だが建物を建設したプレイヤーが建物を撤去できる）できます．
@@ -237,8 +238,9 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 
 # データの互換性
 ## アドオンの互換性
-OTRPはsimutrans standard向けのアドオンであれば全て使えます．
-[斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)はOTRP専用です。
+Simutrans standard 122.0で読み込めるアドオンであれば全て使えます．123.0以降用のアドオンもほとんど使えますが、非対応の機能があるかもしれません。
+
+なお、[斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)はOTRP専用です。
 ## セーブデータの互換性
 - simutrans standardのデータは120.3を含めそのまま読み込めます．
 - extended版OTRPとの互換性はありません．
