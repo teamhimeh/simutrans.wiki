@@ -4,7 +4,7 @@ v41 より、編成の向き反転機能を実装してきましたが、今回(
 
 ## 使用方法
 1.次のpak記述方法に記載した文法で作成した鉄道車両アドオンを用意します(使用するMakeobjは最新版を推奨)  
-2.1.の車両pakと```goods.Reverse.pak```を使用するpakフォルダ(またはaddonsフォルダ)に入れます。  
+2.1.の車両pakと```good.Reverse.pak```を使用するpakフォルダ(またはaddonsフォルダ)に入れます。  
 3.OTRP v44_5以降で起動します。当該アドオンの編成を反転すると、反転時用画像が表示されます。
 ## pak記述方法
 pakファイルの構文を、以下のように修正していきます。
@@ -63,12 +63,12 @@ FreightImage[1][NE]=image.1.7 #画像上は北東向き、走行時は南西向�
 <img width="1024" height="256" alt="image.png" src="https://github.com/user-attachments/assets/09f594e0-08ef-4d6e-b87b-0200129c2d94" />
 
 ## 仕様について
-画像は、反転時には強制的に```freightimagetype=Reverse```で指定した画像が表示されます(積載画像兼反転画像は作れません)。なお、```goods.Reverse.pak```を併用していない場合は画像指定がうまくいきません。
+画像は、反転時には強制的に```freightimagetype=Reverse```で指定した画像が表示されます(積載画像兼反転画像は作れません)。なお、```good.Reverse.pak```を併用していない場合は画像指定がうまくいきません。
 ```freightimagetype```に自身の積載予定だった貨物を指定すると、standardやv44_4以前のOTRP等でも問題なく使用することができます。
 
 ## Q&A
 Q1. 反転走行中に反転時用画像が表示されない  
-A1. ```goods.Reverse.pak```が入っているか確認してください  
+A1. ```good.Reverse.pak```が入っているか確認してください  
 
 Q2. 車両に積載されると通常走行中に反転時用画像が表示されてしまう  
 A2. ```freightimagetype```に自身の積載予定の貨物を設定し、積載時画像を追加してください。  
