@@ -9,6 +9,24 @@ v41 より、編成の向き反転機能を実装してきましたが、今回(
 pakファイルの構文を、以下のように修正していきます。
 先頭車両や最後尾車両について、**同じ向き・配置で前照灯/尾灯だけ異なる**画像を作成し、freightimagetype=Reverseとなる積載画像に指定します。
 ```
+# サンプルコード:クロ383-100 (二等旅客仕様)
+obj=vehicle
+name=JRC_Tsc383_100
+copyright=simupoppo
+waytype=track
+engine_type=electric
+payload=44
+speed=130
+cost=4010000
+weight=35
+RunningCost=15
+length=12
+intro_year=1994
+intro_month=8
+Constraint[Next][0]=JRC_M383
+Constraint[Next][1]=JRC_M383_100
+Constraint[Next][2]=JRC_Mc383
+#---ここから本機能---
 freight=Passagiere
 freightimagetype[0]=Passagiere #積載予定の貨物種を必ずfreightimagetypeに追加してください
 freightimagetype[1]=Reverse #freightimagetypeに貨物"Reverse"を追加します
@@ -41,6 +59,9 @@ FreightImage[1][W]=image.1.5 #画像上は西向き、走行時は東向き
 FreightImage[1][NW]=image.1.6 #画像上は北西向き、走行時は南東向き
 FreightImage[1][NE]=image.1.7 #画像上は北東向き、走行時は南西向き
 ```
+対応するサンプル画像(上段(image.0.n)が通常画像、下段(image.1.n)が反転時用画像)  
+<img width="1024" height="256" alt="image.png" src="https://github.com/user-attachments/assets/09f594e0-08ef-4d6e-b87b-0200129c2d94" />
+
 # 仕様について
 画像は、反転時には強制的にfreightimagetype=Reverseで指定した画像が表示されます(積載画像兼反転画像は作れません)。なお、goods.Reverse.pakを併用していない場合は画像指定がうまくいきません。
 freightimagetypeに自身の積載予定だった貨物を指定すると、standardやv44_4以前のOTRP等でも問題なく使用することができます。
