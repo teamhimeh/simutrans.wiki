@@ -1,15 +1,16 @@
+# 編成反転時用画像について Image for Reversing
 v41 より、編成の向き反転機能を実装してきましたが、今回(v44_5? v45?)編成反転時に使用する画像をpakに設定できるようになりました。
 編成反転時の前照灯/尾灯切り替え等にお使いいただけます。
 
-# 使用方法
+## 使用方法
 1.次のpak記述方法に記載した文法で作成した鉄道車両アドオンを用意します(使用するMakeobjは最新版を推奨)  
 2.1.の車両pakとgoods.Reverse.pakを使用するpakフォルダ(またはaddonsフォルダ)に入れます。  
 3.OTRP v44_5以降で起動します。
-# pak記述方法
+## pak記述方法
 pakファイルの構文を、以下のように修正していきます。
 先頭車両や最後尾車両について、**同じ向き・配置で前照灯/尾灯だけ異なる**画像を作成し、freightimagetype=Reverseとなる積載画像に指定します。
 ```
-# サンプルコード:クロ383-100 (二等旅客仕様)
+## サンプルコード:クロ383-100 (二等旅客仕様)
 obj=vehicle
 name=JRC_Tsc383_100
 copyright=simupoppo
@@ -62,11 +63,11 @@ FreightImage[1][NE]=image.1.7 #画像上は北東向き、走行時は南西向�
 対応するサンプル画像(上段(image.0.n)が通常画像、下段(image.1.n)が反転時用画像)  
 <img width="1024" height="256" alt="image.png" src="https://github.com/user-attachments/assets/09f594e0-08ef-4d6e-b87b-0200129c2d94" />
 
-# 仕様について
+## 仕様について
 画像は、反転時には強制的にfreightimagetype=Reverseで指定した画像が表示されます(積載画像兼反転画像は作れません)。なお、goods.Reverse.pakを併用していない場合は画像指定がうまくいきません。
 freightimagetypeに自身の積載予定だった貨物を指定すると、standardやv44_4以前のOTRP等でも問題なく使用することができます。
 
-# Q&A
+## Q&A
 Q1. 反転走行中に反転時用画像が表示されない  
 A1. goods.Reverse.pakが入っているか確認してください  
 
