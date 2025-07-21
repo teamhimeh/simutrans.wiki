@@ -39,7 +39,7 @@ EmptyImage[N]=image.0.4
 EmptyImage[W]=image.0.5
 EmptyImage[NW]=image.0.6
 EmptyImage[NE]=image.0.7
-#積載時画像:電車等では積載時に誤って反転画像を表示しないように同じ画像を指定する
+#積載時画像:積載時に誤って反転画像を表示しないように同じ画像を指定する
 FreightImage[0][S]=image.0.0
 FreightImage[0][E]=image.0.1
 FreightImage[0][SE]=image.0.2
