@@ -49,10 +49,14 @@ OTRPは、最新版ではなく、バージョン122.0の本体に導入する�
 [https://sourceforge.net/projects/simutrans/files/simutrans/122-0/](https://sourceforge.net/projects/simutrans/files/simutrans/122-0/) から、自分のOSに合うものを取得してください。
 また、Paksetは122.0に対応したものを導入してください。最新版のPaksetでは、正常に動作しないことがあります。
 
-## mac・linuxユーザーの皆さまへ
+## macユーザーの皆さまへ
+
+- OTRPの動作にはライブラリのインストールが必要です。[homebrew](https://brew.sh/index_ja)をインストールの上，ターミナルで`brew install sdl2 libpng freetype zstd`を実行してください。
+- 配布されているバイナリはAppleによる認証を受けていないため、バイナリの実行がOSによって拒否されます。実行が拒否されたら、システム設定 > プライバシーとセキュリティ タブの画面下部に出現するボタンから、OTRPバイナリの実行を許可してください。（macOS Sequoiaの場合）
+
+## linuxユーザーの皆さまへ
 OTRPの動作にはzstdというライブラリのインストールが必要です．  
-macの場合：[homebrew](https://brew.sh/index_ja)をインストールの上，ターミナルで`brew install sdl2 libpng freetype zstd`を実行してください．  
-linuxの場合：[zstd](https://github.com/facebook/zstd)をソースからコンパイルの上，`make install`してください．バージョン1.4.4以上が必要です．
+[zstd](https://github.com/facebook/zstd)をソースからコンパイルの上，`make install`してください．バージョン1.4.4以上が必要です．
 
 ## ja.tabについて
 https://github.com/teamhimeh/simutrans/blob/OTRP-KUTAv6/documentation/ja.OTRP.tab にOTRP用ja.tabを置いておきました．ご自由にお使いください．
