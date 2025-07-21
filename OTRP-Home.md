@@ -251,7 +251,7 @@ Simutrans standard 122.0で読み込めるアドオンであれば全て使え�
 - ribi-arrow
 - [斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [編成反転対応車両アドオン](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing)
-  - standard版でもロードできますので、アドオンを配布する際はstandard版と分けて配布する必要はありません。ただし、standard版では編成反転機能は利用できません。
+  - standard版やv44_5以前のOTRPでもロードできますので、アドオンを配布する際はstandard版と分けて配布する必要はありません。ただし、standard版では編成反転機能は利用できません。
 
 ## セーブデータの互換性
 - simutrans standardのデータは120.3を含めそのまま読み込めます．
