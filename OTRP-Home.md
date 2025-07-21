@@ -21,10 +21,13 @@ English document is not available. Please use a translation service.
 Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?src=hash)
 
 # ダウンロード
-- [**ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
+- [**本体ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
 - [`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
 
-実行には本体の他にribi-arrowアドオンが必要です.  [こちらからダウンロード](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip) してpakセットの中に突っ込んでください．
+本体の他に、以下をpakセットフォルダの中に配置してください。
+
+- [ribi-arrow](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
+- [good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/download/v44_5/good.Reverse.pak)
 
 v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
 
