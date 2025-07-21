@@ -13,7 +13,6 @@ pakファイルの構文を、以下のように修正していきます。
 ## サンプルコード:クロ383-100 (二等旅客仕様)
 obj=vehicle
 name=JRC_Tsc383_100
-copyright=simupoppo
 waytype=track
 engine_type=electric
 payload=44
