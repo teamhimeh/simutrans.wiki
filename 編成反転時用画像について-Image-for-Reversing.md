@@ -84,3 +84,6 @@ A5. v41以降では既に車両の画像を変えずに編成の向きを反転�
 
 Q6. 本機能を設定したpakファイルはOTRP専用になるの？  
 A6. 2025年7月時点で確認したところ、上記の文法通りに作成すればstandard(124.3.1)でも問題なく読み込め、動作していました。
+
+Q7. 反転した車両がずれている気がする  
+A7. 各pakフォルダ内の```config/simconf.tab```にオフセット量を記述することで反転車両の描画位置を通常の車両と同等にすることができます。詳しくは[反転編成の車両の位置関係について](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-%E9%80%A3%E7%B5%90%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-reverse-convoy---reverse-convoy-coupling#%E5%8F%8D%E8%BB%A2%E7%B7%A8%E6%88%90%E3%81%AE%E8%BB%8A%E4%B8%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご覧ください。  
