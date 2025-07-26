@@ -4,7 +4,7 @@ v41 より、編成の向き反転機能を実装してきましたが、v44_5�
 
 ## 使用方法
 1.次のpak記述方法に記載した文法で作成した鉄道車両アドオンを用意します(使用するMakeobjは最新版を推奨)  
-2.1.の車両pakと［good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/tag/v44_5)を使用するpakフォルダ(またはaddonsフォルダ)に入れます。  
+2.1.の車両pakと [good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/tag/v44_5) を使用するpakフォルダ(またはaddonsフォルダ)に入れます。  
 3.OTRP v44_5以降で起動します。当該アドオンの編成を反転すると、反転時用画像が表示されます。
 ## pak記述方法
 pakファイルの構文を、以下のように修正していきます。
