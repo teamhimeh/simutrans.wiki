@@ -62,6 +62,8 @@ FreightImage[1][NE]=image.1.7 #画像上は北東向き、走行時は南西向�
 対応するサンプル画像(上段(image.0.n)が通常画像、下段(image.1.n)が反転時用画像)  
 <img width="1024" height="256" alt="image.png" src="https://github.com/user-attachments/assets/09f594e0-08ef-4d6e-b87b-0200129c2d94" />
 
+※ここでは紹介のため同じ画像ファイル内に通常用と反転時用の2種類の画像を用意しましたが、通常用のファイルのコピーを作成し、コピー版の前照灯と尾灯を入れ替えることで作業を短縮できます。
+
 ## 仕様について
 画像は、反転時には強制的に```freightimagetype=Reverse```で指定した画像が表示されます(積載画像兼反転画像は作れません)。なお、```good.Reverse.pak```を併用していない場合は画像指定がうまくいきません。
 ```freightimagetype```に自身の積載予定だった貨物を指定すると、standardやv44_4以前のOTRP等でも問題なく使用することができます。
