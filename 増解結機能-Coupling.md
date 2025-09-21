@@ -1,6 +1,6 @@
 # 増解結機能
 本機能は、OTRPatchで導入されている編成同士の増解結機能についてのドキュメントです。鉄道、モノレール、ナローゲージ、リニア等の属性で使用できます。  
-[International Forumでの議論](https://forum.simutrans.com/index.php/topic,19064.0.html) および [使い方の説明](https://github.com/teamhimeh/simutrans/blob/OTRP-KUTAv6/documentation/how_to_conv##oy_coupling.pdf) も参考にしてください(**※この２つは初期のドキュメントのため現在のバージョンとは一部異なる部分があります**)。
+[International Forumでの議論](https://forum.simutrans.com/index.php/topic,19064.0.html) および [使い方の説明](https://github.com/teamhimeh/simutrans/blob/OTRP-KUTAv6/documentation/how_to_conv##oy_coupling.pdf) も参考にしてください(**※この２つは初期のドキュメントのため現在のバージョン(本wiki)とは一部異なる部分があります**)。
 
 ## 基本的な操作方法
 1. スケジュール上で、連結を開始する駅を指定します。  
