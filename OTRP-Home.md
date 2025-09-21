@@ -132,7 +132,7 @@ OTRPでは高度なスケジュール設定により，より柔軟な運行が�
 ### 増解結
 本機能はInternational Forumで議論中の機能の先行実装です． [本家フォーラムのスレッドはこちら](https://forum.simutrans.com/index.php/topic,19064.0.html)
 
-増解結の使い方は [こちらを参照](https://github.com/teamhimeh/simutrans/blob/OTRP-KUTAv6/documentation/how_to_convoy_coupling.pdf) してください．
+増解結の使い方は [こちらを参照](https://github.com/teamhimeh/simutrans/wiki/%E5%A2%97%E8%A7%A3%E7%B5%90%E6%A9%9F%E8%83%BD-Coupling)してください。また、一部の図解は[初期のドキュメント](https://github.com/teamhimeh/simutrans/blob/OTRP-KUTAv6/documentation/how_to_convoy_coupling.pdf) も参照できます．
 
 ### 発車時刻指定
 「発車時刻まで待機」を有効にすると，予めスケジュールされた時間に発車するようになります．発車時刻には，ゲーム画面左下部に表示されている時間軸が使用されます．  
