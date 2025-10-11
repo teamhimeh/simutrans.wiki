@@ -28,8 +28,10 @@ Constraint[Next][1]=JRC_M383_100
 Constraint[Next][2]=JRC_Mc383
 #---ここから本機能---
 freight=Passagiere
-freightimagetype[0]=Passagiere #積載予定の貨物種を必ずfreightimagetypeに追加してください
-freightimagetype[1]=Reverse #freightimagetypeに貨物"Reverse"を追加します
+#積載予定の貨物種を必ずfreightimagetypeに追加してください
+freightimagetype[0]=Passagiere
+#freightimagetypeに貨物"Reverse"を追加します
+freightimagetype[1]=Reverse
 #空車時の画像
 EmptyImage[S]=image.0.0
 EmptyImage[E]=image.0.1
