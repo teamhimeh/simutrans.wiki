@@ -52,14 +52,22 @@ FreightImage[0][NW]=image.0.6
 FreightImage[0][NE]=image.0.7
 #Reverse積載時画像:反転中の編成が表示する画像を指定します
 #※反転機能のため、実際に指定する向きは反転走行時と逆向き(アドオン正方向と同じ向き)です
-FreightImage[1][S]=image.1.0 #画像上は南向き、走行時は北向き
-FreightImage[1][E]=image.1.1 #画像上は東向き、走行時は西向き
-FreightImage[1][SE]=image.1.2 #画像上は南東向き、走行時は北西向き
-FreightImage[1][SW]=image.1.3 #画像上は南西向き、走行時は北東向き
-FreightImage[1][N]=image.1.4 #画像上は北向き、走行時は南向き
-FreightImage[1][W]=image.1.5 #画像上は西向き、走行時は東向き
-FreightImage[1][NW]=image.1.6 #画像上は北西向き、走行時は南東向き
-FreightImage[1][NE]=image.1.7 #画像上は北東向き、走行時は南西向き
+#画像上は南向き、走行時は北向き
+FreightImage[1][S]=image.1.0
+#画像上は東向き、走行時は西向き
+FreightImage[1][E]=image.1.1
+#画像上は南東向き、走行時は北西向き
+FreightImage[1][SE]=image.1.2
+#画像上は南西向き、走行時は北東向き
+FreightImage[1][SW]=image.1.3
+#画像上は北向き、走行時は南向き
+FreightImage[1][N]=image.1.4
+#画像上は西向き、走行時は東向き
+FreightImage[1][W]=image.1.5
+#画像上は北西向き、走行時は南東向き
+FreightImage[1][NW]=image.1.6
+#画像上は北東向き、走行時は南西向き
+FreightImage[1][NE]=image.1.7
 ```
 対応するサンプル画像(上段(image.0.n)が通常画像、下段(image.1.n)が反転時用画像)  
 <img width="1024" height="256" alt="image.png" src="https://github.com/user-attachments/assets/09f594e0-08ef-4d6e-b87b-0200129c2d94" />
