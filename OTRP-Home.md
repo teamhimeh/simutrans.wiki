@@ -27,7 +27,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 本体の他に、以下をpakセットフォルダの中に配置してください。
 
-- [ribi-arrow](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
+- [ribi-arrow.pak](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
 - [good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/download/v44_5/good.Reverse.pak)
 
 v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
@@ -41,7 +41,7 @@ v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/re
 </details>
 
 # 導入方法
-1. ribi-arrowをDLしてお使いのpakセットに入れる
+1. ribi-arrow.pak と good.Reverse.pakをDLしてお使いのpakセットに入れる
 2. pakフォルダの中にあるmenuconfでsimpletoolsの37番に適当なキーを割り当てる．例えばmenuconf.tabに`simple_tool[37]=,:`と追記すればコロンを押すとRibiArrowが出現する．
 3. 本体(122.0を推奨)をDLし，simutrans.exeが入ってる所と同じディレクトリに、OTRPの実行ファイルを入れる．
 4. OTRPの実行ファイルを起動する．
@@ -69,18 +69,24 @@ OTRPは使い方を知らなくてもstandardと同じように遊べるよう�
 ## 道路の設定
 ![fig1](https://github.com/teamhimeh/simutrans/raw/OTRP/documentation/images/fig1.png)  
 道路アイコンを**Ctrlキーを押しながら**選択すると追い越しモード等を設定できます．
+設定は道路アイコン上にも反映されます．
 
 [追越モード]
-- oneway: 道路を一方通行にして二車線同じ方向で通行するモードです．このモードの時は道路が一方通行になるので建設時は「:（コロン）」を押して接続方向を確認してください．
-- halt mode: 停留所において追越車線でも客扱い・荷捌きをします．走行中の挙動はonewayと同じです．
-- twoway: 本家standardの道路と同じ挙動をするモードです．対向車が来ないことが保証されるときのみ追い越しできます．
-- only loading convoy: 停車中の車のみ追い越します．
-- prohibited: 一切の追い越しが禁止されます．
-- inverted: twowayモードの状態から車線が左右反転します．
+- [O] 片側二車線一方通行 (oneway): 道路を一方通行にして二車線同じ方向で通行するモードです．このモードの時は道路が一方通行になるので建設時は「:（コロン）」を押して接続方向を確認してください．停留所では左側車線に停車します．
+- [H] 追越車線にも停車 (halt mode): 片側二車線一方通行の派生形で，停留所において追越車線でも客扱い・荷捌きをします．走行中の挙動は片側二車線一方通行と同じです．
+- [T] 対面通行 (twoway)**(デフォルト)**: 本家standardの道路と同じ挙動をする、片側一車線のモードです．対向車が来ないことが保証されるときのみ追い越しできます．
+- [L] 停車中の車のみ追越 (only loading convoy): 停車中の車のみ追い越しをする、片側一車線のモードです．
+- [P] 追越禁止 (prohibited): 一切の追い越しが禁止される、片側一車線のモードです．
+- [I] 車線反転 (inverted): 対面通行モードの状態から車線が左右反転します．
 -----
 [その他]
-- avoid becoming cityroad: 有効化すると道路は市道化しなくなります．（地面の道路にのみ有効）
-- citycars do not enter: 自家用車の進入を禁止します．
+- 市道化を禁止する(avoid becoming cityroad):（地面の道路にのみ有効）有効化すると道路は市道化しなくなり、市道が分岐することもなくなります．
+- 自家用車進入禁止(citycars do not enter): 自家用車の進入を禁止します．
+- 建物を接道しない(no building adjacent):（市道化を禁止する場合にのみ有効）道路に沿って建物が広がるのを防ぐことができます．
+- 市道の分岐を許可(can branch cityroad):（市道化を禁止する場合にのみ有効）市道が分岐することのみを許可します．
+-----
+[高度のオフセット] （高架橋のみ）
+- 高度のオフセット: 高架橋の高度を調整できます．スロープツール等の高さと同じです．v50.2から、高さ-1（通常の半分の高さの高架橋）を建設できます．
 
 ### 道路確認ツール
 「:（コロン）」キーを押すと，道路の接続方向が矢印で確認できます．（表示設定ウィンドウにあるボタンからも使用できます．）また，市道化防止や自家用車進入禁止が設定されている場合以下に従って色が変化します．
