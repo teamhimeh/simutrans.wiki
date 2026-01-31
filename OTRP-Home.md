@@ -212,9 +212,9 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 ### haltクラス
 OTRP v51より、[haltクラスのget_connections()スメソッド](http://dwachs.github.io/simutrans-sqapi-doc/classhalt__x.html#a3566a3403a34e51a7aa58b76bc5c7198)に戻り値の型を変わりました
 
-以前：
+- 以前：
 array<halt_x> halt_x::get_connections(good_desc_x freight)
-これから：
+- これから：
 connection = {halt_x, integer, line_x/convoy_x}
 array<connection> halt_x::get_connections(good_desc_x freight)
 
