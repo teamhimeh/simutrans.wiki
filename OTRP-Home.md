@@ -209,6 +209,93 @@ OTRP v29_6より、[guiクラス](http://dwachs.github.io/simutrans-sqapi-doc/cl
 - static void **take_screenshot** () ... スクリーンショットを撮ります。
 - static void **set_zoom** (int val) ... 画面の拡大率を指定します。拡大率（`val`）は0（最小）〜9（最大）の10段階です。
 
+### haltクラス
+OTRP v51より、[haltクラスのget_connections()スメソッド](http://dwachs.github.io/simutrans-sqapi-doc/classhalt__x.html#a3566a3403a34e51a7aa58b76bc5c7198)に戻り値の型を変わりました
+
+以前：
+array<halt_x> halt_x::get_connections(good_desc_x freight)
+これから：
+connection = {halt_x, integer, line_x/convoy_x}
+array<connection> halt_x::get_connections(good_desc_x freight)
+
+`conn.halt -> halt_x` 接続されたhalt
+`conn.weight -> integer` この接続の重み(所要時間とか)
+`conn.line -> line_x/convoy_x` この接続を使う路線
+
+例）
+```
+local stations = file("routing_stations.csv", "w")
+local halt
+local all_goods = good_desc_list_x();
+local haltstr
+local position
+local connections
+local target
+local weight
+local line
+
+foreach (halt in halt_list_x()) {
+	if (halt) {
+		if (halt.get_line_list().get_count() >= 1) {
+			haltstr = halt.get_name()
+			position = tile_x(0, 0, 0) + halt.get_tile_list()[0]
+
+			stations.writestr(haltstr + "\t" + position + "\t")
+
+			connections = halt.get_connections(all_goods[0])
+
+			for (local index = 0; index < connections.len(); index++) {
+				stations.writestr("")
+				target = connections[index].halt
+				weight = connections[index].weight
+				line   = connections[index].line
+				stations.writestr("{'connection': '" + target.get_name() + "', 'weight': " + weight + ", 'line': '" + line.get_name() + "'}" + ";")
+			}
+
+			stations.writestr("\n")
+		}
+	}
+}
+stations.close()
+```
+
+### scheduleクラス
+OTRP v51より、[schedule_xクラス](http://dwachs.github.io/simutrans-sqapi-doc/classschedule__x.html)に`base_waiting_time`変数を追加された
+
+### schedule_entryクラス
+OTRP v51より、[schedule_entry_xクラス](http://dwachs.github.io/simutrans-sqapi-doc/classschedule__entry__x.html)にx,y,zの座標をちゃんと読み込み出来るように修正しました
+```
+local lines = file("routing_lines.csv", "w")
+local entries
+local line
+local player_lines
+local stop
+
+
+for (local index = 0; index < player_counts; index++) {
+	player_lines = player_x(index).get_line_list()
+	if (player_lines) {
+		foreach (line in player_lines) {
+			if (line.get_goods_catg_index().len() > 0 && line.get_goods_catg_index()[0] == 0) {
+				lines.writestr(line.get_name() + "\t")
+				entries = line.get_schedule().entries
+				lines.writestr(line.get_schedule().base_waiting_time + "\t")
+				foreach (entry in entries) {
+					stop = tile_x(entry.x, entry.y, entry.z).get_halt()
+					if (stop) {
+						lines.writestr(stop.get_name() + ";")
+					}
+				}
+				lines.writestr("\t" + line.get_waytype())
+				lines.writestr("\n")
+			}
+		}
+	}
+}
+
+lines.close()
+```
+
 ## スクリプトジェネレーター
 
 マップ内の線路や駅舎などを建設スクリプト化する機能です．スロープ（坂），way，wayobj，標識・信号，駅舎がSquirrel script化されます．  
