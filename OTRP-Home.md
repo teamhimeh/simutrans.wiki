@@ -51,7 +51,8 @@ v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/re
 ## 本体のバージョンについて
 OTRPは、最新版ではなく、バージョン122.0の本体に導入する必要があります。
 [https://sourceforge.net/projects/simutrans/files/simutrans/122-0/](https://sourceforge.net/projects/simutrans/files/simutrans/122-0/) から、自分のOSに合うものを取得してください。
-また、Paksetは122.0に対応したものを導入してください。最新版のPaksetでは、正常に動作しないことがあります。
+また、Paksetは122.0に対応したものを導入してください。最新版のPaksetでは、正常に動作しないことがあります。  
+[追記] v51では、124.3.1のpaksetおよびセーブデータのロードに対応しいています。ただし、一部122.0から124.3.1までに導入された機能が使用できません。
 
 ## macユーザーの皆さまへ
 
