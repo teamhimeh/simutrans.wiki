@@ -183,6 +183,41 @@ OTRPでは高度なスケジュール設定により，より柔軟な運行が�
 
 他路線との発車枠共有を解除したい場合は、路線選択ボックスの中で `<新しい発車枠グループ>` を選択してください。
 
+## ツールの追加
+
+OTRPでは、いくつかのツールを追加しています。ツールの追加方法は、[日本語化wiki](https://japanese.simutrans.com/index.php?%C0%DF%C4%EA%A5%D5%A5%A1%A5%A4%A5%EB/menuconf.tab)を参考にしてください。
+
+【注意】ツールの番号がStandard(v124以降)と競合しています。Standard(v124以降)のmenuconf.tabやツールバーをOTRPでそのまま使用すると、他のツールが呼び出されるなどの予期せぬ不具合が生じる可能性があります。
+
+### general_tool[i]
+- general_tool[48] **TOOL_REMOVE_HALT**：
+- general_tool[49] **TOOL_EXTINGUISH_WAITING_GOODS**：
+- general_tool[50] TOOL_CHANGE_CITY_OF_BUILDING：（内部で使用）
+- general_tool[51] **TOOL_PIPETTE**：(v50.3-) Standardのピペットツールを移植したものです。standardでは`general_tool[48]`ですが、OTRPでは`generarl_tool[51]`となります。
+- general_tool[52] **TOOL_RECREATE_HALT_NAME**：選択した駅の名称を再生成します。
+
+### simple_tool[i]
+- simple_tool[36] TOOL_CHANGE_ROADSIGN：
+- simple_tool[37] TOOL_SHOW_RIBI：一方通行道路の矢印や市道化防止・自家用車進入禁止の表示をON/OFFします。
+- simple_tool[38] TOOL_TOGGLE_MESSAGE：
+- simple_tool[39] TOOL_MOVE_MAP：
+- simple_tool[40] TOOL_ROLLUP_ALL_WIN：
+- simple_tool[41] TOOL_SWITCH_PUBLIC_PLAYER：(KUTA-) 現在の会社と公共事業を切り替えます。
+- simple_tool[42] TOOL_SENDING_MONEY：（内部で使用）
+- simple_tool[43] TOOL_RECOLOUR_TOOL：（内部で使用）
+- simple_tool[44] TOOL_SHOW_FACTORY_STORAGE：
+- simple_tool[45] TOOL_MERGE_PLAYER：
+- simple_tool[46] TOOL_CHANGE_HALT：
+- simple_tool[47] TOOL_CHANGE_FACTORY：
+- simple_tool[48] TOOL_RESET_GAME_SPEED：(v51-) ネットワークモードにおいて、ゲーム速度を1にする
+- simple_tool[49] TOOL_FIX_GAME_SPEED：(v51-) ネットワークモードにおいて、ゲーム速度を固定する
+
+### dialog_tool[i]
+- dialog_tool[36] DIALOG_ROUTE_SEARCH：経路検索ウインドウを開きます。
+  - (v51-) 旅客以外も検索できるようになりました。
+
+
+
 ## Squirrel API
 
 ### IOライブラリ
