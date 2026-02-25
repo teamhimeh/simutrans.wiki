@@ -99,3 +99,114 @@ A6. 2025年7月時点で確認したところ、上記の文法通りに作成�
 
 Q7. 反転した車両がずれている気がする  
 A7. 各pakフォルダ内の```config/simconf.tab```にオフセット量を記述することで反転車両の描画位置を通常の車両と同等にすることができます。詳しくは[反転編成の車両の位置関係について](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-%E9%80%A3%E7%B5%90%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-reverse-convoy---reverse-convoy-coupling#%E5%8F%8D%E8%BB%A2%E7%B7%A8%E6%88%90%E3%81%AE%E8%BB%8A%E4%B8%A1%E3%81%AE%E4%BD%8D%E7%BD%AE%E9%96%A2%E4%BF%82%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご覧ください。  
+
+# 集電装置不使用画像について Image for No-Electric
+v44_4以降、非電化動力を連結した電車が非電化区間に乗り入れ可能になりましたが、v52より非電化区間を走行予定の電車はパンタグラフなどの集電装置を格納した画像を表示可能になりました。
+## 使用方法
+設定方法は上記編成反転時用画像と同様で、指定する`freightimagetype`を`No_Electric`(通常の非電化走行画像)または`Reverse_No_Electric`(反転時の非電化走行画像)に変更してください。  
+使用するpakフォルダに[good.No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.No_Electric.pak)および[good.Reverse_No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.Reverse_No_Electric.pak)を追加して使用してください。
+
+## pak記述方法
+pakファイルの構文を、以下のように修正していきます。
+```
+## サンプルコード:electric_car
+## 画像:
+## 通常画像はimage.png
+## 反転画像はimage_rev.png
+## パンタ下げ画像はimage_noe.png
+## 反転＋パンタ下げ画像はimage_rev_noe.png
+## 車両の位置は同じ場所を指定(electric_car.pngをコピペして生成)を想定
+obj=vehicle
+name=electric_car
+waytype=track
+engine_type=electric
+payload=44
+speed=130
+cost=4010000
+weight=35
+RunningCost=15
+length=12
+intro_year=1994
+intro_month=8
+#連結設定
+Constraint[Next][0]=any
+Constraint[Prev][0]=any
+#---ここから本機能---
+freight=Passagiere
+#積載予定の貨物種を必ずfreightimagetypeに追加してください
+freightimagetype[0]=Passagiere
+#先頭/最後尾車両はfreightimagetypeに貨物"Reverse"を追加します
+freightimagetype[1]=Reverse
+#パンタグラフのある車両はfreightimagetypeに貨物"No_Electric"を追加します
+freightimagetype[2]=No_Electric
+#パンタグラフのある先頭車両はfreightimagetypeに貨物"Reverse_No_Electric"を追加します
+freightimagetype[3]=Reverse_No_Electric
+#空車時の画像
+EmptyImage[S]=image.0.0
+EmptyImage[E]=image.0.1
+EmptyImage[SE]=image.0.2
+EmptyImage[SW]=image.0.3
+EmptyImage[N]=image.0.4
+EmptyImage[W]=image.0.5
+EmptyImage[NW]=image.0.6
+EmptyImage[NE]=image.0.7
+#積載時画像:積載時に誤って反転画像を表示しないように同じ画像を指定する
+FreightImage[0][S]=image.0.0
+FreightImage[0][E]=image.0.1
+FreightImage[0][SE]=image.0.2
+FreightImage[0][SW]=image.0.3
+FreightImage[0][N]=image.0.4
+FreightImage[0][W]=image.0.5
+FreightImage[0][NW]=image.0.6
+FreightImage[0][NE]=image.0.7
+#Reverse積載時画像:反転中の編成が表示する画像を指定します
+#※反転機能のため、実際に指定する向きは反転走行時と逆向き(アドオン正方向と同じ向き)です
+#画像上は南向き、走行時は北向き
+FreightImage[1][S]=image_rev.0.0
+#画像上は東向き、走行時は西向き
+FreightImage[1][E]=image_rev.0.1
+#画像上は南東向き、走行時は北西向き
+FreightImage[1][SE]=image_rev.0.2
+#画像上は南西向き、走行時は北東向き
+FreightImage[1][SW]=image_rev.0.3
+#画像上は北向き、走行時は南向き
+FreightImage[1][N]=image_rev.0.4
+#画像上は西向き、走行時は東向き
+FreightImage[1][W]=image_rev.0.5
+#画像上は北西向き、走行時は南東向き
+FreightImage[1][NW]=image_rev.0.6
+#画像上は北東向き、走行時は南西向き
+FreightImage[1][NE]=image_rev.0.7
+#No_Electric積載時画像:パンタ下げ画像(順方向)
+FreightImage[2][S]=image_noe.0.0
+FreightImage[2][E]=image_noe.0.1
+FreightImage[2][SE]=image_noe.0.2
+FreightImage[2][SW]=image_noe.0.3
+FreightImage[2][N]=image_noe.0.4
+FreightImage[2][W]=image_noe.0.5
+FreightImage[2][NW]=image_noe.0.6
+FreightImage[2][NE]=image_noe.0.7
+#Reverse_No_Electric積載時画像:反転中の編成が表示する画像を指定します
+#※反転機能のため、実際に指定する向きは反転走行時と逆向き(アドオン正方向と同じ向き)です
+#画像上は南向き、走行時は北向き
+FreightImage[3][S]=image_rev_noe.0.0
+#画像上は東向き、走行時は西向き
+FreightImage[3][E]=image_rev_noe.0.1
+#画像上は南東向き、走行時は北西向き
+FreightImage[3][SE]=image_rev_noe.0.2
+#画像上は南西向き、走行時は北東向き
+FreightImage[3][SW]=image_rev_noe.0.3
+#画像上は北向き、走行時は南向き
+FreightImage[3][N]=image_rev_noe.0.4
+#画像上は西向き、走行時は東向き
+FreightImage[3][W]=image_rev_noe.0.5
+#画像上は北西向き、走行時は南東向き
+FreightImage[3][NW]=image_rev_noe.0.6
+#画像上は北東向き、走行時は南西向き
+FreightImage[3][NE]=image_rev_noe.0.7
+```
+パンタグラフを下げた時の画像については、各自でご用意ください。  
+なお、反転用画像を指定していない中間車両の場合、`No_Electric`のみ指定することで反転時もパンタグラフを下げた画像を指定できます。
+
+## バッテリー車両について
+パンタグラフつき蓄電池車両で本機能を使用する場合、パンタグラフを積んだ車両は電車扱いとし、出力を1kw程度の0より大きい値としてください(v49以降この出力は非電化区間走行時は0kwになります)。そして、パンタグラフを積んでいない車両(または画像未指定の2両目)をバッテリー属性としてください。
