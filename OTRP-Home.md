@@ -31,6 +31,8 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 - [ribi-arrow.pak](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
 - [good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/download/v44_5/good.Reverse.pak)
+- [good.Reverse_No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.Reverse_No_Electric.pak)
+- [good.No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.No_Electric.pak)
 
 v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
 
