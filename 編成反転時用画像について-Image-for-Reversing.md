@@ -120,6 +120,8 @@ obj=vehicle
 name=electric_car
 waytype=track
 engine_type=electric
+## ※必ず出力1kw以上を指定(付随車は電化判定に影響を与えないため)
+power = 1
 payload=44
 speed=130
 cost=4010000
