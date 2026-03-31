@@ -16,6 +16,7 @@ English document is not available. Please use a translation service.
 - [車両や編成の反転](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-%E9%80%A3%E7%B5%90%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-reverse-convoy---reverse-convoy-coupling) (反転時用画像は[こちら](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing))
 - [非電化区間の電車の乗り入れ機能](https://github.com/teamhimeh/simutrans/wiki/%E9%9B%BB%E5%8C%96%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) ([非電化区間走行時のパンタ下げ機能](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing#%E9%9B%86%E9%9B%BB%E8%A3%85%E7%BD%AE%E4%B8%8D%E4%BD%BF%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-image-for-no-electric))
 - [車両の描画位置オフセット機能](https://github.com/teamhimeh/simutrans/wiki/way%E3%81%AB%E3%82%88%E3%82%8B%E8%BB%8A%E4%B8%A1%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E6%A9%9F%E8%83%BD-vehicle-offset)
+- 路面電車(tram-track)車両/編成を鉄道車庫に表示
 
 といった機能が使えるようになります．
 - 導入は簡単です．コンパイルなどは必要ありません．
