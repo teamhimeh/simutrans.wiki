@@ -6,25 +6,24 @@ SimutransのゲームループにMCP（Model Context Protocol）サーバが組�
 
 - AIツール（Claude Codeなど）からSquirrelスクリプトをゲーム内で実行できます
 - Squirrelスクリプトには、SimutransのスクリプトAPI（路線・停留所・車両・都市・工場など）がすべて利用可能です
+- `-mcp-port` オプションつきで起動した時のみ利用できます。デフォルトでは無効です
 - 操作はローカルホストのみに公開されます（外部からはアクセスできません）
 
 ## 前提条件
 
-- OTRP-KUTAv6バイナリ（MCPサーバ機能を含む版）
-- Claude Code（[公式サイト](https://claude.ai/code)）
+- OTRP v54以降
 
 ## 起動方法
 
 SimutransをMCPサーバ付きで起動するには、`-mcp-port` オプションを指定します。
 
 ```
-./sim -mcp-port 13354 -load game1
+./sim -mcp-port 13354
 ```
 
 | オプション | 説明 |
 |---|---|
 | `-mcp-port PORT` | MCPサーバをPORTで起動（デフォルト: 13354） |
-| `-load SAVENAME` | セーブデータ名（拡張子・パス不要） |
 
 起動後、ポートがLISTEN状態になるまで数秒かかります。
 
@@ -44,7 +43,7 @@ SimutransをMCPサーバ付きで起動するには、`-mcp-port` オプショ�
 }
 ```
 
-> **注意:** Simutransを先に起動してからClaude Codeを開いてください。Simutransが起動していない状態では接続に失敗します。
+> **注意:** Simutransを先に起動してからAIエージェントを開いてください。Simutransが起動していない状態では接続に失敗します。
 
 ## 利用可能なツール
 
@@ -63,66 +62,7 @@ Squirrelスクリプトを受け取り、ゲーム内で実行します。
 
 ## Squirrel API
 
-スクリプトからはSimutransの標準スクリプトAPIがすべて使用できます。主なクラスと関数を示します。
-
-### グローバルオブジェクト・関数
-
-| 名前 | 説明 |
-|---|---|
-| `world` | マップ全体の情報へのアクセス（テーブル、関数ではない） |
-| `player_x(nr)` | プレイヤーオブジェクトを取得 |
-
-### `world` オブジェクト
-
-| メソッド | 戻り値 | 説明 |
-|---|---|---|
-| `world.get_time()` | `time_x` | 現在のゲーム内時刻 |
-| `world.get_size()` | `coord` | マップサイズ |
-| `world.find_nearest_city(coord)` | `city_x` | 指定座標に最も近い都市 |
-| `world.get_convoy_list()` | リスト | 全車両リスト |
-| `world.get_attraction_list()` | リスト | 全観光地リスト |
-| `world.get_citizens()` | array | 都市人口の推移 |
-
-### `player_x` クラス
-
-| メソッド | 戻り値 | 説明 |
-|---|---|---|
-| `player_x(nr).get_name()` | string | プレイヤー名 |
-| `player_x(nr).is_valid()` | bool | プレイヤーが存在するか |
-| `player_x(nr).get_line_list()` | `line_list_x` | 路線リスト |
-
-### `line_list_x` クラス
-
-| メソッド / 構文 | 説明 |
-|---|---|
-| `lines.get_count()` | 路線数を返す |
-| `foreach(line in lines)` | 路線を順番に取得（`line` は `line_x`） |
-
-### `line_x` クラス
-
-| メソッド | 戻り値 | 説明 |
-|---|---|---|
-| `line.get_name()` | string | 路線名 |
-| `line.is_valid()` | bool | 路線が存在するか |
-| `line.get_owner()` | `player_x` | 路線のオーナー |
-| `line.get_convoy_list()` | リスト | この路線の車両リスト |
-| `line.get_way_type()` | int | 交通種別 |
-
-### `halt_x` クラス（停留所）
-
-| メソッド | 戻り値 | 説明 |
-|---|---|---|
-| `halt.get_name()` | string | 停留所名 |
-| `halt.is_valid()` | bool | 停留所が存在するか |
-| `halt.get_line_list()` | `line_list_x` | 経由する路線リスト |
-| `halt.get_convoy_list()` | リスト | 現在停車中の車両リスト |
-
-### `time_x` クラス
-
-| フィールド | 説明 |
-|---|---|
-| `year` | 年 |
-| `month` | 月（1〜12） |
+利用可能なAPIの完全なリストはSimutransのソースコード（`script/api/` ディレクトリ以下）を参照してください。Simutransのスクリプト機能（AIスクリプト・シナリオスクリプト）と同じAPIが利用できます。
 
 ## スクリプト例
 
@@ -168,6 +108,3 @@ return result
 
 スクリプト実行時のエラーはゲームデータディレクトリの `script-mcp.log` に記録されます。スクリプトがエラーになった場合はこのファイルを確認してください。
 
-## APIの詳細
-
-利用可能なAPIの完全なリストはSimutransのソースコード（`script/api/` ディレクトリ以下）を参照してください。Simutransのスクリプト機能（AIスクリプト・シナリオスクリプト）と同じAPIが利用できます。
