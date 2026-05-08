@@ -17,6 +17,7 @@ English document is not available. Please use a translation service.
 - [非電化区間の電車の乗り入れ機能](https://github.com/teamhimeh/simutrans/wiki/%E9%9B%BB%E5%8C%96%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) ([非電化区間走行時のパンタ下げ機能](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing#%E9%9B%86%E9%9B%BB%E8%A3%85%E7%BD%AE%E4%B8%8D%E4%BD%BF%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-image-for-no-electric))
 - [車両の描画位置オフセット機能](https://github.com/teamhimeh/simutrans/wiki/way%E3%81%AB%E3%82%88%E3%82%8B%E8%BB%8A%E4%B8%A1%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E6%A9%9F%E8%83%BD-vehicle-offset)
 - 路面電車(tram-track)車両/編成を鉄道車庫に表示
+- [MCPサーバー機能]()
 
 といった機能が使えるようになります．
 - 導入は簡単です．コンパイルなどは必要ありません．
@@ -405,6 +406,9 @@ lines.close()
 - (v53より)車庫転送時、転送先を車庫一覧から選ぶことができます。ctrlキーを押しながら「車庫へ」もしくは「車庫に転送」ボタンを押してください。
 - (v53より)車庫にある編成を別の車庫に転送できるようになりました。スケジュールに転送先の車庫1つのみを設定すると編成のスタートボタンが「車庫に転送」ボタンに変化します。
 - (v53より)路線、編成のグラフについて、輸送量の個数×タイル数(いわゆるトンキロなどの量に相当)を表示できるようになりました(v53以前のデータ分は記録されていないため、古いデータを読み込んだ場合にはv53以前の分は0となります)。
+- (v54より)貨物を生産する発電所が利用可能です。産業名(原名)の末尾に`kraftwerk`または`Power Plant`と付けることで使用できます。生産産業および中間産業が利用できます。
+- (v54より)連結の不完全な編成(連結設定を守らない連結順序の編成)が出庫出来ます。※連結が不完全な編成は車庫ウィンドウで`allow invalid convoy`ボタンを押すと組成可能です。なお、連結の不完全な編成は単独走行および営業運転ができず、出力0の回送編成となります(そのため、自動車、船、飛行機での組成はできません)。
+- (v54より)wav形式の音楽ファイルをBGMとして利用できます
 
 # 設定項目
 主にsimuconf.tabや「高度な設定」で編集する項目です．  
@@ -447,7 +451,8 @@ Simutrans standard 122.0で読み込めるアドオンであれば全て使え�
 - [斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   - 斜めタイル停留所アドオンは、standard版やv44_5以前のOTRPではエラーとなります。ご注意ください。
 - [編成反転対応車両アドオン](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing)
-  - standard版やv44_5以前のOTRPでもロードできますので、アドオンを配布する際はstandard版と分けて配布する必要はありません。ただし、standard版では編成反転機能は利用できません。
+  - standard版やv44_5以前のOTRPでもロードできますので、アドオンを配布する際はstandard版と分けて配布する必要はありません。ただし、standard版では編成反転機能は利用できません。  
+v54以降はstandard用最新pak(makeobj 60.9使用)およびextended用のpakもロード可能です（extended用の機能は使用できません）  
 
 ## セーブデータの互換性
 - simutrans standardのデータは120.3を含めそのまま読み込めます．
