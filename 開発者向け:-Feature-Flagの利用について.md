@@ -39,7 +39,7 @@ C プリプロセッサの `#if` / `#endif` を使って、未完成または段
 `config.default` に以下の行を追加すると、自分のローカルビルドでだけ `#if NEW_FEATURE` ブロックを有効にできます。
 
 ```
-CFLAGS += -DCONVOI_TEMPLATE=1
+CFLAGS += -DNEW_FEATURE=1
 ```
 
 この行は **`config.default` に書く**のであって、`Makefile` や `config.template` には書かないでください。`config.default` は `.gitignore` で管理されているため、コミットに含まれません。
