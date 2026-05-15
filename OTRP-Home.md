@@ -212,6 +212,8 @@ general_toolは一般的なツールで、マップ上をクリックしたり�
 |general_tool[50]|TOOL_CHANGE_CITY_OF_BUILDING|(内部で使用)|
 |general_tool[51]|TOOL_PIPETTE|(v50.3-) ピペットツール<br>※standardでは`general_tool[48]`ですが、OTRPでは`generarl_tool[51]`となります。|
 |general_tool[52]|TOOL_RECREATE_HALT_NAME|選択した駅の名称を再生成します|
+|general_tool[53]|TOOL_CHANGE_WAY_SETTINGS|道路のOTRP設定（追い越し、市道化許可等）を道路自体は変更せずに上書きします|
+|general_tool[54]|TOOL_CHANGE_WAY_OFFSET|道`way`の車両オフセット設定を変更します|
 
 
 ### simple_tool[i]
