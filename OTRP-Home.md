@@ -29,7 +29,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 
 # ダウンロード
 - [**本体ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
-- [日本語化ファイル`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
+- [日本語化ファイル`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab) (お使いのpakフォルダの`pak_hogehoge/text/`に入れてください)
 
 本体の他に、以下をpakセットフォルダの中に配置してください。
 
