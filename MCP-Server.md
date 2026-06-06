@@ -5,6 +5,7 @@ SimutransのゲームループにMCP（Model Context Protocol）サーバが組�
 ## 概要
 
 - AIツール（Claude Codeなど）からSquirrelスクリプトをゲーム内で実行できます
+  - ゲーム内で操作を行うには、AIツールがSimutrans用のSquirrelスクリプトを生成する必要があります。Squirrelスクリプト生成のための補助として、[simutrans-agent-skills](https://github.com/teamhimeh/simutrans-agent-skills) などをご利用ください。
 - Squirrelスクリプトには、SimutransのスクリプトAPI（路線・停留所・車両・都市・工場など）がすべて利用可能です
 - `-mcp-port` オプションつきで起動した時のみ利用できます。デフォルトでは無効です
 - 操作はローカルホストのみに公開されます（外部からはアクセスできません）
