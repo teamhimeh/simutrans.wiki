@@ -1,4 +1,4 @@
-# Simutrans OTRP Wiki 目次（サイドバー）
+# 目次
 
 ## 🏠 ホーム・リリース情報
 - [[OTRP-Home]]
