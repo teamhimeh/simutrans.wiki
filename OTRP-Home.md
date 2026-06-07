@@ -29,9 +29,10 @@ English document is not available. Please use a translation service.
 Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?src=hash)
 
 # ダウンロード
+### 本体
 - [**本体ダウンロードはこちら**](https://github.com/teamhimeh/simutrans/releases) 
 - [日本語化ファイル`ja.OTRP.tab` はこちら](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab) (お使いのpakフォルダの`pak_hogehoge/text/`に入れてください)
-
+### 追加ファイル
 本体の他に、以下をpakセットフォルダの中に配置してください。
 
 - [ribi-arrow.pak](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
