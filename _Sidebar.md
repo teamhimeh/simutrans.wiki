@@ -6,12 +6,7 @@
 - [[OTRP-Releases-(v31‐v35)]]
 
 ### 追加pak・日本語化ファイル
-- 追加ファイル
-  - [一方通行表示用ribi_arrow.pak](https://ftp.iij.ad.jp/pub/osdn.jp/otrp/76098/RibiArrow.zip)
-  - [反転画像表示用good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/download/v44_5/good.Reverse.pak)
-  - [反転・パンタ下げ画像表示用good.Reverse_No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.Reverse_No_Electric.pak)
-  - [パンタ下げ画像表示用good.No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.No_Electric.pak)
-  - [日本語化ファイルja.OTRP.tab](https://raw.githubusercontent.com/teamhimeh/simutrans/OTRP-KUTAv6/documentation/ja.OTRP.tab)
+[追加pak・日本語化ファイルはこちら](https://github.com/teamhimeh/simutrans/wiki/OTRP-Home#%E8%BF%BD%E5%8A%A0%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
 
 ## 📖 ユーザー向けマニュアル・機能解説
 
