@@ -34,6 +34,7 @@
 ## 💻 開発者向け情報
 - [[開発者向け:-Feature-Flagの利用について]]
 - [[MCP-Server]]
+- [Squirrel API](https://teamhimeh.github.io/simutrans/otrp-squirrel-api/)
 
 ## 🗄️ アーカイブ（過去の仕様案など）
 - [[（アーカイブ）両方向信号における進路開通条件の追加]]
