@@ -2,6 +2,7 @@
 
 ## 🏠 ホーム・リリース情報
 - [[OTRP-Home]]
+- [OTRP Releases](https://github.com/teamhimeh/simutrans/releases)
 - [[OTRP-Releases-(v31‐v35)]]
 
 ## 📖 ユーザー向けマニュアル・機能解説
