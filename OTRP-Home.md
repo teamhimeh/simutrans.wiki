@@ -11,7 +11,7 @@ English document is not available. Please use a translation service.
 - 範囲整地・建築ツールなど大規模開発に適したツール群
 - [運行スケジュールの高度な設定．発車時刻の絶対時間指定や，乗降禁止](https://github.com/teamhimeh/simutrans/wiki/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6%E3%81%AE%E8%AA%AC%E6%98%8E)，[ほかの路線のスケジュールで継続運行](https://github.com/teamhimeh/simutrans/wiki/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%B5%82%E7%82%B9%E3%81%8B%E3%82%89%E5%88%A5%E8%B7%AF%E7%B7%9A%E3%81%AE%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%B8%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%81%99%E3%82%8B%E6%A9%9F%E8%83%BD)
 - [列車の増解結](https://github.com/teamhimeh/simutrans/wiki/%E5%A2%97%E8%A7%A3%E7%B5%90%E6%A9%9F%E8%83%BD-Coupling)と[連結入出庫](https://github.com/teamhimeh/simutrans/wiki/%E9%80%A3%E7%B5%90%E5%85%A5%E5%87%BA%E5%BA%AB%E6%A9%9F%E8%83%BD-coupling-convoy-enter-and-leave-depot)
-- [斜めタイル停留所](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [斜めタイル停留所(v33_1以降)・勾配タイル停留所(v57_0_1以降)](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%83%BB%E5%8B%BE%E9%85%8D%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [所要時間に基づいた旅客経路検索機能](https://github.com/teamhimeh/simutrans/wiki/%E6%89%80%E8%A6%81%E6%99%82%E9%96%93%E3%83%99%E3%83%BC%E3%82%B9%E6%97%85%E5%AE%A2%E7%B5%8C%E8%B7%AF%E6%8E%A2%E7%B4%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [車両や編成の反転](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-%E9%80%A3%E7%B5%90%E8%A6%AA%E5%AD%90%E9%96%A2%E4%BF%82%E5%8F%8D%E8%BB%A2%E6%A9%9F%E8%83%BD-reverse-convoy---reverse-convoy-coupling) (反転時用画像は[こちら](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing))
 - [非電化区間の電車の乗り入れ機能](https://github.com/teamhimeh/simutrans/wiki/%E9%9B%BB%E5%8C%96%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) ([非電化区間走行時のパンタ下げ機能](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing#%E9%9B%86%E9%9B%BB%E8%A3%85%E7%BD%AE%E4%B8%8D%E4%BD%BF%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-image-for-no-electric))
@@ -399,7 +399,7 @@ lines.close()
 - 駅一覧ウィンドウのオプションで，「公共駅を含める」を有効にすると，自社の乗り入れがある公共駅も駅一覧ウィンドウに表示されます．
 - 駅併合ツールは「設定」→「ライバル会社」画面にあります。ツールは公共事業プレイヤーで実行してください。
 - 駅に滞留している貨物を一括で削除するツールを追加します。`general_tool[49]`にキーを割り当てることで使用できます。自社駅に使用でき、公共事業に限って全社の駅に使用できます。
-- 専用アドオンを導入すると、斜めのタイルに停留所/駅を設置できるようになります。詳細は[斜めタイル停留所について](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を参照してください。
+- 専用アドオンを導入すると、斜めのタイルに停留所/駅を設置できるようになります。詳細は[斜めタイル停留所・勾配タイル停留所について](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%83%BB%E5%8B%BE%E9%85%8D%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を参照してください。
 - 旅客や貨物の経路探索において、ルートコスト法のかわりに所要時間実績による探索を利用できます。有効化の仕方や詳しい説明は、[所要時間ベース旅客経路探索について](https://github.com/teamhimeh/simutrans/wiki/%E6%89%80%E8%A6%81%E6%99%82%E9%96%93%E3%83%99%E3%83%BC%E3%82%B9%E6%97%85%E5%AE%A2%E7%B5%8C%E8%B7%AF%E6%8E%A2%E7%B4%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を参照してください。
 - (v48より)引退した産業が一定確率で閉業するモードを追加しました。設定よりONにすることができます。また、閉業してほしくない産業については各産業ウィンドウから「閉業しない」ように設定できます。
 - (v49より)各産業ごとに、生産する貨物の出荷単位を設定可能になりました(デフォルト：10個)。
@@ -455,8 +455,8 @@ Simutrans standard 122.0で読み込めるアドオンであれば全て使え�
 なお、以下のアドオンはOTRP専用です。
 
 - ribi-arrow
-- [斜めタイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-  - 斜めタイル停留所アドオンは、standard版やv44_5以前のOTRPではエラーとなります。ご注意ください。
+- [斜めタイル停留所アドオン・勾配タイル停留所アドオン](https://github.com/teamhimeh/simutrans/wiki/%E6%96%9C%E3%82%81%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%83%BB%E5%8B%BE%E9%85%8D%E3%82%BF%E3%82%A4%E3%83%AB%E5%81%9C%E7%95%99%E6%89%80%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+  - 斜めタイル停留所アドオン、および勾配タイル停留所アドオンは、standard版やv44_5以前のOTRPではエラーとなります。ご注意ください。
 - [編成反転対応車両アドオン](https://github.com/teamhimeh/simutrans/wiki/%E7%B7%A8%E6%88%90%E5%8F%8D%E8%BB%A2%E6%99%82%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-Image-for-Reversing)
   - standard版やv44_5以前のOTRPでもロードできますので、アドオンを配布する際はstandard版と分けて配布する必要はありません。ただし、standard版では編成反転機能は利用できません。  
 v54以降はstandard用最新pak(makeobj 60.9使用)およびextended用のpakもロード可能です（extended用の機能は使用できません）  
