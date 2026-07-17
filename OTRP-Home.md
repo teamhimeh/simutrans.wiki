@@ -19,7 +19,7 @@ English document is not available. Please use a translation service.
 - 路面電車(tram-track)車両/編成を鉄道車庫に表示
 - [MCPサーバー機能](https://github.com/teamhimeh/simutrans/wiki/MCP-Server)
 - [編成テンプレート機能](https://github.com/teamhimeh/simutrans/wiki/%5Bv55.3%E2%80%90%5D-%E7%B7%A8%E6%88%90%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [徒歩乗り換え機能]()
+- [徒歩乗り換え機能](徒歩乗り換え機能)
 
 といった機能が使えるようになります．
 - 導入は簡単です．コンパイルなどは必要ありません．
@@ -200,56 +200,20 @@ OTRPでは高度なスケジュール設定により，より柔軟な運行が�
 
 他路線との発車枠共有を解除したい場合は、路線選択ボックスの中で `<新しい発車枠グループ>` を選択してください。
 
+### 徒歩乗り換え機能
+Experimental/Extendedにも存在する徒歩乗り換え機能ですが、OTRPでもv58より有効化されています。ただし、**徒歩乗り換え可能な貨物は「旅客`Passagiere`」のみです**。
+
+- 「高度な設定」の「経路」タブから、「徒歩乗り換えを有効化」を選ぶと使用可能です。
+- 徒歩乗り換えに関する経路検索上のペナルティ(選ばれにくさ)を「高度な設定」で設定可能です。ルートコスト法と所要時間ベースの両方で設定できます。単位はそれぞれ「徒歩乗り換え1マスあたりのタイムロス」となります（同じ乗り換え回数でも徒歩乗り換えの距離が遠いほどペナルティが大きくなります）。
+- 同時に、出発/到着地点から最寄り駅までの距離が遠い場合にペナルティを「高度な設定」から設定可能です。有効な場合、徒歩乗り換えのペナルティと同等のペナルティが課されるため、最寄り駅を積極的に使うようになります。
+- 徒歩乗り換えは、2つの駅の集客範囲が互いに被っている場合に有効ですが、旅客は複数回連続して徒歩乗り換えをしません(Extendedとは異なります!)。また、最初に駅に到着した客、および駅から目的地まで歩く下車客は徒歩乗り換えをしません(別の駅への徒歩乗り換えによって疑似的に有効範囲が広がることはありません)。
+
 ## ツールの追加
 
-OTRPでは、いくつかのツールを追加しています。ツールの追加方法は、[日本語化wiki](https://japanese.simutrans.com/index.php?%C0%DF%C4%EA%A5%D5%A5%A1%A5%A4%A5%EB/menuconf.tab)を参考にしてください。
+OTRPでは、いくつかのツールを追加しています。[ツールの一覧はこちら](https://github.com/teamhimeh/simutrans/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E5%AE%9A%E7%BE%A9)。ツールの追加方法は、[日本語化wiki](https://japanese.simutrans.com/index.php?%C0%DF%C4%EA%A5%D5%A5%A1%A5%A4%A5%EB/menuconf.tab)を参考にしてください。
 
 【注意】ツールの番号がStandard(v124以降)と競合しています。Standard(v124以降)のmenuconf.tabやツールバーをOTRPでそのまま使用すると、他のツールが呼び出されるなどの予期せぬ不具合が生じる可能性があります。
 
-### general_tool[i]
-general_toolは一般的なツールで、マップ上をクリックしたり、ドラッグしたりという操作を伴います。
-
-
-|番号|ツール名|説明|
-|---|---|---|
-|general_tool[48]|TOOL_REMOVE_HALT||
-|general_tool[49]|TOOL_EXTINGUISH_WAITING_GOODS|駅に滞留している旅客・郵便・貨物を消します|
-|general_tool[50]|TOOL_CHANGE_CITY_OF_BUILDING|(内部で使用)|
-|general_tool[51]|TOOL_PIPETTE|(v50.3-) ピペットツール<br>※standardでは`general_tool[48]`ですが、OTRPでは`generarl_tool[51]`となります。|
-|general_tool[52]|TOOL_RECREATE_HALT_NAME|選択した駅の名称を再生成します|
-|general_tool[53]|TOOL_CHANGE_WAY_SETTINGS|道路のOTRP設定（追い越し、市道化許可等）を道路自体は変更せずに上書きします|
-|general_tool[54]|TOOL_CHANGE_WAY_OFFSET|道`way`の車両オフセット設定を変更します|
-
-
-### simple_tool[i]
-シンプルツールは、ツールボタンのクリックや、操作キーのみで操作が完結するツールです。
-
-
-|番号|ツール名|説明|
-|---|---|---|
-|simple_tool[36]|TOOL_CHANGE_ROADSIGN|(内部で使用)|
-|simple_tool[37]|TOOL_SHOW_RIBI|一方通行道路の矢印や市道化防止・自家用車進入禁止の表示をON/OFFします|
-|simple_tool[38]|TOOL_TOGGLE_MESSAGE|(内部で使用)|
-|simple_tool[39]|TOOL_MOVE_MAP|(内部で使用)|
-|simple_tool[40]|TOOL_ROLLUP_ALL_WIN|(内部で使用)|
-|simple_tool[41]|TOOL_SWITCH_PUBLIC_PLAYER|(KUTA-) 現在の会社と公共事業を切り替えます|
-|simple_tool[42]|TOOL_SENDING_MONEY|(内部で使用)|
-|simple_tool[43]|TOOL_RECOLOUR_TOOL|(内部で使用)|
-|simple_tool[44]|TOOL_SHOW_FACTORY_STORAGE|(内部で使用)|
-|simple_tool[45]|TOOL_MERGE_PLAYER|(内部で使用)|
-|simple_tool[46]|TOOL_CHANGE_HALT|(内部で使用)|
-|simple_tool[47]|TOOL_CHANGE_FACTORY|(内部で使用)|
-|simple_tool[48]|TOOL_RESET_GAME_SPEED|(v51-) ネットワークモードにおいて、ゲーム速度を1にします|
-|simple_tool[49]|TOOL_FIX_GAME_SPEED|(v51-) ネットワークモードにおいて、ゲーム速度を固定します|
-
-
-### dialog_tool[i]
-ダイアログツールは、ウィンドウを表示するツールです。
-
-
-|番号|ツール名|説明|
-|---|---|---|
-|dialog_tool[36]|DIALOG_ROUTE_SEARCH|経路検索ウインドウを開きます<br> ● (v51-) 旅客以外も検索できます|
 
 
 ## Squirrel API
