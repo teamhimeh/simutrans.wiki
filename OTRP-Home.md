@@ -19,7 +19,7 @@ English document is not available. Please use a translation service.
 - 路面電車(tram-track)車両/編成を鉄道車庫に表示
 - [MCPサーバー機能](https://github.com/teamhimeh/simutrans/wiki/MCP-Server)
 - [編成テンプレート機能](https://github.com/teamhimeh/simutrans/wiki/%5Bv55.3%E2%80%90%5D-%E7%B7%A8%E6%88%90%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [徒歩乗り換え機能](https://github.com/teamhimeh/simutrans/wiki/OTRP-Home#%E5%BE%92%E6%AD%A9%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E6%A9%9F%E8%83%BD)
+- [徒歩乗り換え機能](https://github.com/teamhimeh/simutrans/wiki/%E6%89%80%E8%A6%81%E6%99%82%E9%96%93%E3%83%99%E3%83%BC%E3%82%B9%E6%97%85%E5%AE%A2%E7%B5%8C%E8%B7%AF%E6%8E%A2%E7%B4%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E5%BE%92%E6%AD%A9%E9%80%A3%E7%B5%A1)
 
 といった機能が使えるようになります．
 - 導入は簡単です．コンパイルなどは必要ありません．
