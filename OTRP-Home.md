@@ -41,6 +41,7 @@ Twitterハッシュタグ： [#OTRPatch](https://twitter.com/hashtag/OTRPatch?sr
 - [good.Reverse.pak](https://github.com/teamhimeh/simutrans/releases/download/v44_5/good.Reverse.pak)
 - [good.Reverse_No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.Reverse_No_Electric.pak)
 - [good.No_Electric.pak](https://github.com/teamhimeh/simutrans/releases/download/v52/good.No_Electric.pak)
+- [航送用pak](https://github.com/teamhimeh/simutrans/wiki/%E8%88%AA%E9%80%81%E6%A9%9F%E8%83%BD#%E7%A9%8D%E8%BC%89%E9%87%8F%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 v35_1以降の過去のバイナリは https://github.com/teamhimeh/simutrans/releases から取得できます。
 
