@@ -21,6 +21,7 @@
 - [[連結入出庫機能-coupling-convoy-enter-and-leave-depot]]
 - [[編成反転機能-連結親子関係反転機能-reverse-convoy---reverse-convoy-coupling]]
 - [[wayによる車両オフセット機能-vehicle-offset]]
+- [[航送機能]]
 
 ### インフラ・施設機能
 - [[信号システムについて]]
